@@ -1,0 +1,2 @@
+# whoopprivacy
+Whoop Privacy Policy
